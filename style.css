@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 700px;
+    margin: 40px auto;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+
+.poster {
+    width: 100%;
+    border-radius: 12px;
+}
+
+
+.description {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+
+.characters {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    display: inline-block;
+}
+
+.characters li {
+    margin: 10px 0;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.characters img {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
